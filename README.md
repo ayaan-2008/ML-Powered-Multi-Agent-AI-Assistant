@@ -45,3 +45,170 @@ Agent Routing System
 ┌──────────────┬─────────────┬────────────┬────────────┐
 │ Browser Agent│ Math Agent │ File Agent │ Chat Agent │
 └──────────────┴─────────────┴────────────┴────────────┘
+
+
+| Technology      | Purpose                |
+| --------------- | ---------------------- |
+| Python          | Core Programming       |
+| Scikit-learn    | Machine Learning       |
+| CountVectorizer | NLP Text Vectorization |
+| MultinomialNB   | Intent Classification  |
+| Joblib          | Model Serialization    |
+| NLP             | Command Understanding  |
+📂 Project Structure
+ML-Powered-Multi-Agent-AI-Assistant/
+│
+├── trainer.py
+├── agent.py
+├── intent_model.pkl
+└── README.md
+
+🧪 Machine Learning Workflow
+1️⃣ Training Data Collection
+
+The model is trained using manually labeled command-intent datasets.
+
+Example:
+
+("open youtube", "browser")
+("6 + 9", "math")
+("create file notes.txt", "file")
+("hello", "chat")
+2️⃣ Text Vectorization
+
+The project uses:
+
+CountVectorizer()
+
+to convert textual commands into numerical vectors understandable by the ML model.
+
+Configuration Used:
+
+CountVectorizer(
+    lowercase=True,
+    token_pattern=r"(?u)\b\w+\b|[+*/=-]",
+    ngram_range=(1,2)
+)
+Features:
+Lowercase normalization
+Mathematical operator recognition
+Bigram support
+3️⃣ Intent Classification
+
+The assistant uses:
+
+MultinomialNB()
+
+to classify commands into predefined intents.
+
+Supported Intents:
+
+browser
+math
+file
+chat
+4️⃣ Model Training
+model.fit(X, y)
+
+The model learns relationships between:
+
+command patterns
+intent labels
+5️⃣ Model Serialization
+joblib.dump(model, "intent_model.pkl")
+
+The trained model is saved locally for fast reuse.
+
+🚀 Installation
+Clone Repository
+git clone https://github.com/ayaan-2008/ML-Powered-Multi-Agent-AI-Assistant.git
+Install Dependencies
+pip install -r requirements.txt
+▶️ Running The Project
+Step 1 — Train The Model
+python trainer.py
+
+This generates:
+
+intent_model.pkl
+Step 2 — Run The Assistant
+python agent.py
+💬 Example Interaction
+Enter Command: open youtube
+
+Detected Intent: browser
+
+Browser Agent Activated
+📖 Supported Command Types
+🌐 Browser Commands
+open youtube
+launch chrome
+search python
+information on earth
+
+➗ Math Commands
+6 + 9
+multiply 9 and 3
+calculate 9+6
+78 x 2
+
+📁 File Commands
+create file notes.txt
+read file notes.txt
+
+💬 Chat Commands
+hello
+how are you
+lets talk
+thank you
+🧩 Current Capabilities
+NLP Intent Recognition
+Command Classification
+Multi-Agent Routing
+Lightweight ML Pipeline
+Mathematical Input Recognition
+Conversational AI Handling
+Modular AI Framework
+🔮 Future Improvements
+🎙️ Voice Recognition
+🔊 Text-To-Speech
+🧠 Context Memory
+⚡ Dynamic Agent Execution
+🤖 Neural Network Integration
+🧭 Agentic AI Planning System
+🌐 API Integration
+🗄️ Database Memory System
+📚 Technical Concepts Demonstrated
+
+This project demonstrates:
+
+Natural Language Processing
+Text Vectorization
+Intent Classification
+Machine Learning Pipelines
+Agent Routing Systems
+Modular AI Architecture
+NLP Tokenization
+Model Persistence
+🎯 Project Classification
+
+ML-Powered Multi-Agent AI Assistant
+
+This project represents an early-stage intelligent agent architecture capable of:
+
+dynamic intent recognition
+modular task routing
+scalable AI system expansion
+📌 Conclusion
+
+The ML-Powered Multi-Agent AI Assistant demonstrates how Machine Learning and NLP can be integrated into modular AI systems to create intelligent command interpretation architectures.
+
+This project serves as a foundational step toward:
+
+Autonomous AI Assistants
+Agentic AI Systems
+Intelligent Automation Platforms
+NLP-Based Command Systems
+👨‍💻 Author
+
+Developed by Abdul Ayaan
