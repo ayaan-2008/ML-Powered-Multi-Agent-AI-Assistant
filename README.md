@@ -6,6 +6,9 @@ An intelligent AI assistant built using **Machine Learning**, **Natural Language
 
 # 📌 Overview
 
+<img width="1379" height="969" alt="image" src="https://github.com/user-attachments/assets/22a15a92-09c3-427b-93e9-3826f3cfde23" />
+
+
 This project combines:
 - Machine Learning
 - NLP-based intent recognition
