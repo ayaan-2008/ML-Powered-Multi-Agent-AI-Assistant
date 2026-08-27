@@ -1,6 +1,17 @@
-# 🤖 ML-Powered Multi-Agent AI Assistant
+# ML-Powered Multi-Agent AI Assistant
 
-An intelligent AI assistant built using **Machine Learning**, **Natural Language Processing (NLP)**, and a **Multi-Agent Architecture** capable of understanding user commands and dynamically routing them to specialized agents.
+An intelligent AI assistant built using **Machine Learning**, **NLP**, and a **Multi-Agent Architecture** capable of understanding user commands and dynamically routing them to specialized agents.
+
+[![machine-learning](https://img.shields.io/badge/machine--learning-ML-blue)](https://github.com/topics/machine-learning)
+[![nlp](https://img.shields.io/badge/nlp-NLP-orange)](https://github.com/topics/nlp)
+[![artificial-intelligence](https://img.shields.io/badge/artificial--intelligence-AI-green)](https://github.com/topics/artificial-intelligence)
+[![python](https://img.shields.io/badge/python-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/topics/python)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F8993D?style=flat&logo=scikit-learn&logoColor=white)](https://github.com/topics/scikit-learn)
+[![intent-classification](https://img.shields.io/badge/intent--classification-Task-red)](https://github.com/topics/intent-classification)
+[![multi-agent](https://img.shields.io/badge/multi--agent-Architecture-purple)](https://github.com/topics/multi-agent)
+[![chatbot](https://img.shields.io/badge/chatbot-Chatbot-yellow)](https://github.com/topics/chatbot)
+[![text-classification](https://img.shields.io/badge/text--classification-NLP-blueviolet)](https://github.com/topics/text-classification)
+[![ai-assistant](https://img.shields.io/badge/ai--assistant-Assistant-critical)](https://github.com/topics/ai-assistant)
 
 ---
 
